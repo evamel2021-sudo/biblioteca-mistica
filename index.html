@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#9d5b8f" />
+    <meta name="description" content="Biblioteca Mística: estudos de Tarot, Baralho Cigano, tiragens e materiais de conhecimento." />
+    <title>Biblioteca Mística</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="stars" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Página inicial da Biblioteca Mística">
+        <span class="brand-mark" aria-hidden="true">☾</span>
+        <span>Biblioteca Mística</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#cartas">Cartas</a>
+        <a href="#tiragens">Tiragens</a>
+        <a href="#conhecimentos">Conhecimentos</a>
+        <button class="favorites-button" type="button" aria-label="Abrir favoritos">
+          ♡ <span>Favoritos</span>
+          <span class="favorites-count" hidden>0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Um espaço para estudo e reflexão</p>
+          <h1>Descubra os símbolos,<br />encontre novas perspectivas.</h1>
+          <p class="hero-description">
+            Explore cartas, significados e métodos de tiragem em uma biblioteca organizada
+            para aprendizado consciente.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#cartas">Explorar cartas</a>
+            <a class="button button-secondary" href="#tiragens">Conhecer tiragens</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Ilustração mística com lua e flores">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="moon">☾</div>
+          <div class="spark spark-one">✦</div>
+          <div class="spark spark-two">✧</div>
+          <div class="spark spark-three">✦</div>
+          <div class="flower flower-one">❀</div>
+          <div class="flower flower-two">✿</div>
+          <div class="crystal">◇</div>
+        </div>
+      </section>
+
+      <section class="collections" id="cartas" aria-labelledby="collections-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Coleções principais</p>
+            <h2 id="collections-title">Escolha seu caminho de estudo</h2>
+          </div>
+          <div class="search-wrap">
+            <label for="site-search" class="sr-only">Pesquisar na biblioteca</label>
+            <input id="site-search" type="search" placeholder="Pesquisar..." autocomplete="off" />
+            <span aria-hidden="true">⌕</span>
+          </div>
+        </div>
+
+        <div class="card-grid">
+          <a class="collection-card tarot-card" href="#tarot">
+            <span class="card-icon" aria-hidden="true">✺</span>
+            <div>
+              <p>Coleção completa</p>
+              <h3>Tarot</h3>
+              <span>22 Arcanos Maiores · 56 Arcanos Menores</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="collection-card cigano-card" href="#cigano">
+            <span class="card-icon" aria-hidden="true">❦</span>
+            <div>
+              <p>Guia interpretativo</p>
+              <h3>Baralho Cigano</h3>
+              <span>36 cartas com imagens e significados</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="collection-card oracle-card" href="#oraculo">
+            <span class="card-icon" aria-hidden="true">☾</span>
+            <div>
+              <p>Reflexão guiada</p>
+              <h3>Oráculo Inteligente</h3>
+              <span>Perguntas, símbolos e tendências</span>
+            </div>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="feature-strip" id="tiragens" aria-label="Recursos da Biblioteca Mística">
+        <article>
+          <span aria-hidden="true">✦</span>
+          <h3>Tiragens completas</h3>
+          <p>Metodologias ilustradas para diferentes momentos da vida.</p>
+          <a href="#tiragens">Em breve <span aria-hidden="true">→</span></a>
+        </article>
+        <article>
+          <span aria-hidden="true">♧</span>
+          <h3>Conhecimento</h3>
+          <p>Astrologia, estudos de cartas e referências bibliográficas.</p>
+          <a href="#conhecimentos">Em breve <span aria-hidden="true">→</span></a>
+        </article>
+        <article>
+          <span aria-hidden="true">♡</span>
+          <h3>Favoritos</h3>
+          <p>Guarde o que deseja revisar novamente neste dispositivo.</p>
+          <button class="text-button favorites-link" type="button">Ver favoritos <span aria-hidden="true">→</span></button>
+        </article>
+      </section>
+
+      <section class="symbolic-note" id="conhecimentos">
+        <span class="note-icon" aria-hidden="true">✧</span>
+        <div>
+          <h2>Um estudo simbólico, não uma previsão de fatos</h2>
+          <p>Os conteúdos desta biblioteca estimulam reflexão e autoconhecimento. Nenhuma interpretação substitui orientação profissional ou decisões baseadas em fatos.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="./"><span class="brand-mark" aria-hidden="true">☾</span><span>Biblioteca Mística</span></a>
+      <p>Estudo, reflexão e simbologia.</p>
+    </footer>
+
+    <aside class="favorites-panel" aria-hidden="true" aria-label="Conteúdos favoritos">
+      <div class="favorites-panel-head">
+        <h2>Meus favoritos</h2>
+        <button class="panel-close" type="button" aria-label="Fechar favoritos">×</button>
+      </div>
+      <p class="favorites-empty">Você ainda não salvou favoritos.</p>
+      <div class="favorites-list"></div>
+    </aside>
+    <div class="panel-backdrop" hidden></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
