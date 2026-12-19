@@ -4,13 +4,12 @@ Site pessoal público de estudos de Tarot e Baralho Cigano, desenvolvido em HTML
 
 ## Publicação
 
-O projeto pode ser publicado gratuitamente pelo GitHub Pages:
+O projeto possui um fluxo automático em `.github/workflows/pages.yml`. Para ativar a publicação, abra o repositório no GitHub:
 
 1. Abra **Settings** no repositório.
 2. Acesse **Pages**.
-3. Em **Build and deployment**, selecione **Deploy from a branch**.
-4. Escolha a branch `main` e a pasta `/ (root)`.
-5. Salve.
+3. Em **Build and deployment**, selecione **GitHub Actions**.
+4. Use **Actions** > **Publicar Biblioteca Mística** > **Run workflow** se a execução não iniciar automaticamente.
 
 O endereço público seguirá o formato `https://evamel2021-sudo.github.io/biblioteca-mistica/`.
 
